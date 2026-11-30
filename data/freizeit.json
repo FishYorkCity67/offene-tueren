@@ -2,8 +2,8 @@
  "version": 1,
  "feed": "freizeit",
  "title": "Freizeit & Events",
- "generated": "2026-11-29T14:29:52+01:00",
- "count": 24,
+ "generated": "2026-11-30T16:39:16+01:00",
+ "count": 25,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
   {
@@ -63,9 +63,9 @@
    "daily": false
   },
   {
-   "id": "491a4f69f1d00e",
+   "id": "7b0a4ca1b19eed",
    "title": "Düsseldorfer Weihnachtsmarkt",
-   "org": "Düsseldorfer Weihnachtsmarkt",
+   "org": "www.visitduesseldorf.de",
    "category": "saisonal",
    "start": "2026-11-19T11:00:00+01:00",
    "end": "2026-12-30T15:00:00+01:00",
@@ -83,7 +83,7 @@
     "https://www.visitduesseldorf.de/event/duesseldorfer-weihnachtsmarkt-c632015b44"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -114,7 +114,7 @@
     "https://www.krefeld.de/miks-weihnachtsmarkt-made-krefeld"
    ],
    "firstSeen": "2026-11-20T14:04:38+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -142,7 +142,7 @@
     "https://www.krefeld.de/tradition-40-linner-weihnachtsmarkt"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -256,11 +256,11 @@
     "https://www.krefeld.de/taxonomy/term/1044"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": null,
    "price": "",
-   "openingHours": "Donnerstag von 17-21 Uhr",
+   "openingHours": "",
    "daily": false
   },
   {
@@ -285,7 +285,7 @@
     "https://www.krefeld.de/aussteller-und-gastronomen-fuer-weihnachtsmarkt-made-krefeld-gesucht"
    ],
    "firstSeen": "2026-11-22T13:40:03+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -427,7 +427,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -484,7 +484,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -512,7 +512,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -540,7 +540,7 @@
     "https://www.krefeld.de/kitsch-kunst-co-am-19-september"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -569,7 +569,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -597,7 +597,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-25T15:32:24+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -605,9 +605,9 @@
    "daily": true
   },
   {
-   "id": "0c522a6de2feb1",
+   "id": "201922dd46851b",
    "title": "Weihnachtsmarkt in Düsseldorf",
-   "org": "Weihnachten",
+   "org": "www.visitduesseldorf.de",
    "category": "saisonal",
    "start": "2027-11-19T00:00:00+01:00",
    "end": "2027-11-19T23:59:00+01:00",
@@ -620,12 +620,13 @@
    "minAge": null,
    "audience": "alle",
    "needsAdult": false,
-   "description": "Zur Vorweihnachtszeit erstrahlt die Stadt jedes Jahr im festlichen Glanz: Der Lichterdom strahlt hell, es duftet nach gebrannten Mandeln und der Düsseldorfer Weihnachtsmarkt lockt mit Kunsthandwerk, Altstadtmarkt und …",
+   "description": "Mehr als ein Weihnachtsmarkt Weihnachtsmarkt in Düsseldorf Zur Vorweihnachtszeit erstrahlt die Stadt jedes Jahr im festlichen Glanz: Der Lichterdom strahlt hell, es duftet nach gebrannten Mandeln und der Düsseldorfer …",
    "sources": [
-    "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
+    "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf",
+    "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
    ],
    "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2026-11-22T13:40:03+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -661,6 +662,34 @@
    "daily": false
   },
   {
+   "id": "33ac458bb8ad37",
+   "title": "Häufig gestellte Fragen",
+   "org": "www.visitduesseldorf.de",
+   "category": "saisonal",
+   "start": "2027-11-22T11:00:00+01:00",
+   "end": "2027-11-22T15:00:00+01:00",
+   "allDay": false,
+   "address": "",
+   "city": "Düsseldorf",
+   "lat": 51.225402,
+   "lng": 6.776314,
+   "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq",
+   "minAge": null,
+   "audience": "alle",
+   "needsAdult": false,
+   "description": "Weihnachtsmarkt Düsseldorf Häufig gestellte Fragen Container Anreise | Busunternehmer*in | Sonstiges Container Anreise An welchen Tagen hat der Weihnachtsmarkt geschlossen? Am Totensonntag (Sonntag, 22. November) und …",
+   "sources": [
+    "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
+   ],
+   "firstSeen": "2026-11-30T16:39:16+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
+   "verified": false,
+   "free": true,
+   "price": "",
+   "openingHours": "Donnerstag, 24. Dezember) sind sie von 11 bis 15 Uhr",
+   "daily": false
+  },
+  {
    "id": "a49c506d1a2af5",
    "title": "30 Hütten eröffnen am 26. November Weihnachtsmarkt \"Made in Krefeld\" zieht Besucher an",
    "org": "Krefeld",
@@ -681,7 +710,7 @@
     "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
+   "lastSeen": "2026-11-30T16:39:16+01:00",
    "verified": false,
    "free": null,
    "price": "",
