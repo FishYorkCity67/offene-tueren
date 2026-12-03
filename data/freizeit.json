@@ -2,8 +2,8 @@
  "version": 1,
  "feed": "freizeit",
  "title": "Freizeit & Events",
- "generated": "2026-12-01T23:47:35+01:00",
- "count": 26,
+ "generated": "2026-12-03T04:57:18+01:00",
+ "count": 27,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
   {
@@ -27,7 +27,7 @@
     "https://museum-kaiserswerth.de/aktuelles/andrea-bertolt-mohr-rheinwaerts"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -83,7 +83,7 @@
     "https://www.visitduesseldorf.de/event/duesseldorfer-weihnachtsmarkt-c632015b44"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -114,7 +114,7 @@
     "https://www.krefeld.de/miks-weihnachtsmarkt-made-krefeld"
    ],
    "firstSeen": "2026-11-20T14:04:38+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -142,7 +142,7 @@
     "https://www.krefeld.de/tradition-40-linner-weihnachtsmarkt"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -170,7 +170,7 @@
     "https://www.deutschestextilmuseum.de/workshop/fuehrung/aktuelles"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -198,7 +198,7 @@
     "https://www.kunsthalle-duesseldorf.de/"
    ],
    "firstSeen": "2026-12-01T23:47:35+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -227,7 +227,7 @@
     "https://www.tuppenhof.de/"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -256,7 +256,7 @@
     "https://www.tuppenhof.de/"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -284,7 +284,7 @@
     "https://www.krefeld.de/taxonomy/term/1044"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -313,7 +313,7 @@
     "https://www.krefeld.de/aussteller-und-gastronomen-fuer-weihnachtsmarkt-made-krefeld-gesucht"
    ],
    "firstSeen": "2026-11-22T13:40:03+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -399,7 +399,7 @@
     "https://clemens-sels-museum-neuss.de/kalender/familienfuehrung-22-11-2026"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -427,7 +427,7 @@
     "https://www.bebop-kaarst.de/ferienprogramm"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": false,
    "price": "45,00 €",
@@ -455,7 +455,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -492,6 +492,34 @@
    "daily": false
   },
   {
+   "id": "9904bb03eebace",
+   "title": "Erste Hilfe für psychische Gesundheit",
+   "org": "Haus der Jugend",
+   "category": "ferienprogramm",
+   "start": "2027-04-29T08:00:00+02:00",
+   "end": "2027-04-29T17:00:00+02:00",
+   "allDay": false,
+   "address": "Lacombletstraße 10, 40239 Düsseldorf",
+   "city": "Düsseldorf",
+   "lat": 51.247263,
+   "lng": 6.800547,
+   "url": "https://jugendring-duesseldorf.de/termin/psychische-gesundheit-27/",
+   "minAge": null,
+   "audience": "alle",
+   "needsAdult": false,
+   "description": "<p>Psychische Probleme bei Kindern und Jugendlichen können euch als Gruppenleitende in Gruppenstunden oder auf Ferienfreizeiten begegnen. Doch wie geht man damit um? In diesem Workshop beschäftigen wir uns mit Fragen…</p>\\n",
+   "sources": [
+    "https://jugendring-duesseldorf.de/termine/list/?tribe-bar-date"
+   ],
+   "firstSeen": "2026-12-03T04:57:18+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
+   "verified": false,
+   "free": true,
+   "price": "",
+   "openingHours": "",
+   "daily": false
+  },
+  {
    "id": "e06e0436a6d4e5",
    "title": "Rheinkirmes in Düsseldorf",
    "org": "www.visitduesseldorf.de",
@@ -512,7 +540,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -540,7 +568,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -568,7 +596,7 @@
     "https://www.krefeld.de/kitsch-kunst-co-am-19-september"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -597,7 +625,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -625,7 +653,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-25T15:32:24+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -654,7 +682,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
    ],
    "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -710,7 +738,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
    ],
    "firstSeen": "2026-11-30T16:39:16+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -719,30 +747,31 @@
   },
   {
    "id": "a49c506d1a2af5",
-   "title": "30 Hütten eröffnen am 26. November Weihnachtsmarkt \"Made in Krefeld\" zieht Besucher an",
+   "title": "Glühwein-Clubbing auf dem Weihnachtsmarkt",
    "org": "Krefeld",
    "category": "saisonal",
-   "start": "2027-11-26T00:00:00+01:00",
-   "end": "2027-11-26T23:59:00+01:00",
-   "allDay": true,
+   "start": "2027-11-26T17:00:00+01:00",
+   "end": "2027-11-26T21:00:00+01:00",
+   "allDay": false,
    "address": "",
    "city": "Krefeld",
    "lat": 51.326021,
    "lng": 6.569501,
-   "url": "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher",
+   "url": "https://www.krefeld.de/gluehwein-clubbing-auf-dem-weihnachtsmarkt",
    "minAge": null,
    "audience": "alle",
    "needsAdult": false,
-   "description": ". November Weihnachtsmarkt \"Made in Krefeld\" zieht Besucher an Datum 23.11.2026 - Lesedauer 3 Minuten Vorlesen © Marcel Rotzinger Lichter und Dekoration prägen das Erscheinungsbild des Weihnachtsmarktes. Was im Jahr …",
+   "description": "| Krefeld Glühwein-Clubbing auf dem Weihnachtsmarkt Beim Glühwein-Clubbing auf dem Krefelder Weihnachtsmarkt legen jeden Donnerstag von 17-21 Uhr zwei DJs chillige Clubsounds auf. Vorlesen © Stadtmarketing DJ legt in …",
    "sources": [
+    "https://www.krefeld.de/gluehwein-clubbing-auf-dem-weihnachtsmarkt",
     "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-12-01T23:47:35+01:00",
+   "lastSeen": "2026-12-03T04:57:18+01:00",
    "verified": false,
    "free": null,
    "price": "",
-   "openingHours": "",
+   "openingHours": "Donnerstag von 17-21 Uhr",
    "daily": false
   }
  ]
