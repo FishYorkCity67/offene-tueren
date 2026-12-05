@@ -2,38 +2,10 @@
  "version": 1,
  "feed": "offene-tueren",
  "title": "Tag der offenen Tür",
- "generated": "2026-12-04T06:19:56+01:00",
- "count": 67,
+ "generated": "2026-12-05T14:27:47+01:00",
+ "count": 64,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
-  {
-   "id": "3406bfbc5e1a47",
-   "title": "Tag der offenen Tür",
-   "org": "Käthe-Kollwitz-Schule",
-   "category": "schule",
-   "start": "2026-12-02T10:30:00+01:00",
-   "end": "2026-12-05T12:30:00+01:00",
-   "allDay": false,
-   "address": "Erfurter Straße 40, 40880 Ratingen",
-   "city": "Ratingen",
-   "lat": 51.292284,
-   "lng": 6.81971,
-   "url": "https://kksreal.de/tag/tag-der-offenen-tuer/",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "lwitz-Schule in Ratingen Lintorf: 10.30 – 12.30 Uhr West: 09.30 – 11.30 Uhr Komm vorbei und schaue dir unsere Schule an! Am Freitag, 29.11.2024 startet um 16.00 Uhr am Standort West der Tag der offenen Tür. Einen Tag …",
-   "sources": [
-    "https://kksreal.de/tag/tag-der-offenen-tuer/"
-   ],
-   "firstSeen": "2026-11-29T14:29:52+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "",
-   "daily": true
-  },
   {
    "id": "abf3b7b932d917",
    "title": "Tag der offenen Tür",
@@ -81,66 +53,6 @@
    "description": "Tag der offenen Tür : Am Samstag, 5. Dezember 2026, starten wir um 10 Uhr gemeinsam in der Friendship-Hall mit allen Infos zum Ablauf. Bei einer anschließenden Führung kommen Sie mit Schülerinnen und Schülern, …",
    "sources": [
     "https://www.suitbertus.de/gemeindeleben/informationen-tdot-und-neue-5er/"
-   ],
-   "firstSeen": "2026-11-11T22:33:10+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "",
-   "daily": false
-  },
-  {
-   "id": "8fcd80d9d87537",
-   "title": "Tag der offenen Tür",
-   "org": "Freiherr-vom-Stein-Realschule",
-   "category": "schule",
-   "start": "2026-12-05T10:00:00+01:00",
-   "end": "2026-12-05T12:00:00+01:00",
-   "allDay": false,
-   "address": "Freiherr-vom-Stein-Realschule, Bonn",
-   "city": "Bonn",
-   "lat": 50.751474,
-   "lng": 7.043375,
-   "url": "https://www.bonn.de/medien-global/amt-40/Tag-der-offenen-Tuer-2026-27.pdf",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "RS Freiherr-vom-Stein-Realschule 05.12.2026 · 10:00-12:00 Uhr",
-   "sources": [
-    "https://www.bonn.de/medien-global/amt-40/Tag-der-offenen-Tuer-2026-27.pdf"
-   ],
-   "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "",
-   "daily": false
-  },
-  {
-   "id": "eb7b2cfddf241a",
-   "title": "Tag der offenen Tür",
-   "org": "Käthe-Kollwitz-Schule",
-   "category": "schule",
-   "start": "2026-12-05T10:30:00+01:00",
-   "end": "2026-12-05T12:30:00+01:00",
-   "allDay": false,
-   "address": "Erfurter Straße 40, 40880 Ratingen",
-   "city": "Ratingen",
-   "lat": 51.292284,
-   "lng": 6.81971,
-   "url": "https://kksreal.de/tag/tag-der-offenen-tuer/",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "lwitz-Schule in Ratingen Lintorf: 10.30 – 12.30 Uhr West: 09.30 – 11.30 Uhr Komm vorbei und schaue dir unsere Schule an! Am Freitag, 29.11.2024 startet um 16.00 Uhr am Standort West der Tag der offenen Tür. Einen Tag …",
-   "sources": [
-    "https://kksreal.de/tag/tag-der-offenen-tuer/",
-    "https://kksreal.de/neue-bilder/",
-    "https://www.borbecker-x.de/",
-    "https://www.borbecker-x.de",
-    "https://www.kksreal.de/"
    ],
    "firstSeen": "2026-11-11T22:33:10+01:00",
    "lastSeen": "2026-12-04T06:19:56+01:00",
@@ -318,7 +230,7 @@
     "https://tu-dresden.de/studium/vor-dem-studium/termine/termine/studienmesse-studierbar"
    ],
    "firstSeen": "2026-11-13T13:19:29+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -402,7 +314,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -430,7 +342,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -458,7 +370,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -486,7 +398,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -604,7 +516,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -632,7 +544,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -660,7 +572,7 @@
     "https://studieren.de/studium-veranstaltungen.t-0.s-12.html"
    ],
    "firstSeen": "2026-11-23T15:50:49+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -688,7 +600,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -716,7 +628,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -800,7 +712,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -828,7 +740,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -913,7 +825,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -941,7 +853,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -969,7 +881,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -997,7 +909,7 @@
     "https://www.uni-giessen.de/de/ueber-uns/veranstaltungen/sonstige/hit"
    ],
    "firstSeen": "2026-11-12T01:50:27+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -1053,7 +965,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1138,7 +1050,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1251,7 +1163,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1279,7 +1191,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1307,7 +1219,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-22T13:40:03+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1335,7 +1247,7 @@
     "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/schul-und-sportamt/schulen/artikel.87864.php"
    ],
    "firstSeen": "2026-11-22T13:40:03+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1363,7 +1275,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1391,7 +1303,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-13T13:19:29+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1419,7 +1331,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1447,7 +1359,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1475,7 +1387,7 @@
     "https://www.bonn.de/medien-global/amt-40/Tag-der-offenen-Tuer-2026-27.pdf"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1559,7 +1471,7 @@
     "https://www.aubi-plus.de/messe/azubi-studientage-koblenz-2027-9162/"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -1587,7 +1499,7 @@
     "https://www.bonn.de/medien-global/amt-40/Tag-der-offenen-Tuer-2026-27.pdf"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1728,7 +1640,7 @@
     "https://studieren.de/tag-der-offenen-tuer.veranstaltungshinweis.t-0.event-195939.html"
    ],
    "firstSeen": "2026-11-18T14:10:21+01:00",
-   "lastSeen": "2026-12-03T04:57:18+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1756,7 +1668,7 @@
     "https://studieren.de/studium-veranstaltungen.t-0.s-12.html"
    ],
    "firstSeen": "2026-11-18T14:10:21+01:00",
-   "lastSeen": "2026-12-03T04:57:18+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1840,7 +1752,7 @@
     "https://studieren.de/offener-campustag.veranstaltungshinweis.t-0.event-195989.html"
    ],
    "firstSeen": "2026-11-29T14:29:52+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1896,7 +1808,7 @@
     "https://studieren.de/offener-campustag.veranstaltungshinweis.t-0.event-195990.html"
    ],
    "firstSeen": "2026-11-23T15:50:49+01:00",
-   "lastSeen": "2026-12-04T06:19:56+01:00",
+   "lastSeen": "2026-12-05T14:27:47+01:00",
    "verified": false,
    "free": null,
    "price": "",
