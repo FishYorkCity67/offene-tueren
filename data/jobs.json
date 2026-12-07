@@ -2,8 +2,8 @@
  "version": 1,
  "feed": "jobs",
  "title": "Ferienjobs",
- "generated": "2026-12-06T14:47:46+01:00",
- "count": 102,
+ "generated": "2026-12-07T16:46:35+01:00",
+ "count": 93,
  "source": "Jobsuche der Bundesagentur für Arbeit",
  "ageRule": "minAge 13 = ab 13/14 möglich (leichte Arbeit), 15 = Ferienjob ab 15, 16, 18",
  "jobs": [
@@ -29,31 +29,55 @@
    "description": "Wir bieten dir • 15 % Personalrabatt • Eine abwechslungsreiche Tätigkeit in einem tollen Team • Kostengünstiges Essen in unserem Mitarbeiterrestaurant Wer du bist • Du bist Schüler:in oder Student:in oder auf der Suche nach einem Ferienjob. • Du bist mindestens 16 Jahre alt. • Du bist zuverlässig und arbeitest gerne …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
-   "id": "ba-16971-500512578-S",
+   "id": "ba-12951-8d5d4790-1d4f-403b--S",
    "title": "Ferienjob Verkauf - Teilzeit (20 Std./Woche)",
-   "employer": "Ikea Deutschland GmbH & Co KG",
+   "employer": "IKEA Deutschland GmbH & Co. KG",
    "type": "verkauf",
    "minAge": 16,
    "ageReason": "laut Anzeige ab 16",
    "city": "Düsseldorf",
-   "address": "40589 Düsseldorf",
-   "lat": 51.172191,
-   "lng": 6.826408,
-   "hours": "",
+   "address": "40212 Düsseldorf",
+   "lat": 51.223601,
+   "lng": 6.782077,
+   "hours": "20 Std. pro Woche",
    "pay": "",
    "payPerHour": null,
    "period": "Weihnachtsferien",
-   "start": "2026-12-23",
-   "published": "2026-12-04",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16971-500512578-S",
-   "contact": "bewerberservice@ikea.com",
-   "description": "Wir bieten dir • 15 % Personalrabatt • Kostengünstiges Essen in unserem Mitarbeiterrestaurant • Eine abwechslungsreiche Tätigkeit in einem tollen Team Wer du bist • Du bist Schüler:in oder Student:in oder auf der Suche nach einem Ferienjob. • Du bist mindestens 16 Jahre alt. • Du bist zuverlässig und arbeitest gerne …",
+   "start": "2026-12-07",
+   "published": "2026-12-07",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-8d5d4790-1d4f-403b--S",
+   "contact": "über die Jobbörse der Arbeitsagentur",
+   "description": "Wir bieten dir ✓ 15 % Personalrabatt ✓ Kostengünstiges Essen in unserem Mitarbeiterrestaurant ✓ Eine abwechslungsreiche Tätigkeit in einem tollen Team Diese Stelle (in der Selbstbedienungshalle) ist zum 23.12.2026 bis zum 05.01.2027 befristet zu besetzen. Die Arbeitszeit beträgt 20 Stunden pro Woche. Sie verteilt …",
    "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "firstSeen": "2026-12-07T16:46:35+01:00",
+   "lastSeen": "2026-12-07T16:46:35+01:00"
+  },
+  {
+   "id": "ba-13465-00021a6a80a001-S",
+   "title": "Reinigungskraft (m/w/d) Büro",
+   "employer": "WISAG Job & Karriere GmbH & Co. KG",
+   "type": "buero",
+   "minAge": 16,
+   "ageReason": "laut Anzeige ab 16",
+   "city": "Grefrath, Niederrhein",
+   "address": "47929 Grefrath, Niederrhein",
+   "lat": 51.340734,
+   "lng": 6.350354,
+   "hours": "",
+   "pay": "15,00 € pro Stunde",
+   "payPerHour": 15.0,
+   "period": "Nebenbei",
+   "start": "2026-12-07",
+   "published": "2026-12-07",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6a80a001-S",
+   "contact": "0173 7446 164",
+   "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. Unsere Spezialisten der WISAG Gebäudereinigung setzen Maßstäbe in Sachen Sauberkeit. Ob in …",
+   "source": "Bundesagentur für Arbeit",
+   "firstSeen": "2026-12-07T16:46:35+01:00",
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-10001-1004117070-S",
@@ -77,7 +101,7 @@
    "description": "Wir sind ein deutsch-türkisches Großhandelsunternehmen und suchen eine zuverlässige Büroaushilfe, gerne Schüler, Studenten oder Quereinsteiger. **Deine Aufgaben:** - Ablage und Sortierung von Rechnungen und Lieferscheinen - Scannen, Kopieren und Dateneingabe - Allgemeine Büroarbeiten - Unterstützung der Buchhaltung …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-06T14:47:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988341826-S",
@@ -101,7 +125,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988209484-S",
@@ -125,7 +149,7 @@
    "description": "#### ​ Du bringst Erfahrung und Fachwissen mit – wir die passenden Perspektiven. Bei persona service erwarten dich abwechslungsreiche Aufgaben, ein professionelles Umfeld sowie Unternehmen, die dein Know-how schätzen. Starte mit uns deinen nächsten Karriereschritt – erstklassig, professionell und menschlich. ## Deine …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-04T06:20:52+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-987821869-S",
@@ -149,7 +173,7 @@
    "description": "#### ​ Du bringst Erfahrung und Fachwissen mit – wir die passenden Perspektiven. Bei persona service erwarten dich abwechslungsreiche Aufgaben, ein professionelles Umfeld sowie Unternehmen, die dein Know-how schätzen. Starte mit uns deinen nächsten Karriereschritt – erstklassig, professionell und menschlich. ## Deine …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-987821979-S",
@@ -173,7 +197,7 @@
    "description": "#### ​ Du bringst Erfahrung und Fachwissen mit – wir die passenden Perspektiven. Bei persona service erwarten dich abwechslungsreiche Aufgaben, ein professionelles Umfeld sowie Unternehmen, die dein Know-how schätzen. Starte mit uns deinen nächsten Karriereschritt – erstklassig, professionell und menschlich. ## Deine …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-987992199-S",
@@ -197,79 +221,31 @@
    "description": "#### ​ Du bringst Erfahrung und Fachwissen mit – wir die passenden Perspektiven. Bei persona service erwarten dich abwechslungsreiche Aufgaben, ein professionelles Umfeld sowie Unternehmen, die dein Know-how schätzen. Starte mit uns deinen nächsten Karriereschritt – erstklassig, professionell und menschlich. ## Deine …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
-   "id": "ba-12122-987745307-S",
-   "title": "Bürokauffrau (m/w/d)",
-   "employer": "persona service AG & Co. KG",
+   "id": "ba-13465-00021a6a891001-S",
+   "title": "Buchhalter | Finanzbuchhalter (m/w/d)",
+   "employer": "WISAG Job & Karriere GmbH & Co. KG",
    "type": "buero",
    "minAge": 18,
-   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
-   "city": "Tönisvorst",
-   "address": "47918 Tönisvorst",
-   "lat": 51.31543,
-   "lng": 6.450736,
+   "ageReason": "keine Hinweise, dass Jugendliche angesprochen sind",
+   "city": "Duisburg",
+   "address": "47269 Duisburg",
+   "lat": 51.360439,
+   "lng": 6.788553,
    "hours": "",
    "pay": "",
    "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-12-01",
-   "published": "2026-12-01",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-987745307-S",
+   "period": "Nebenbei",
+   "start": "2026-12-07",
+   "published": "2026-12-07",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6a891001-S",
    "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du bringst Erfahrung und Fachwissen mit – wir die passenden Perspektiven. Bei persona service erwarten dich abwechslungsreiche Aufgaben, ein professionelles Umfeld sowie Unternehmen, die dein Know-how schätzen. Starte mit uns deinen nächsten Karriereschritt – erstklassig, professionell und menschlich. ## Deine …",
+   "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. Unsere Spezialisten der WISAG Gebäudereinigung setzen Maßstäbe in Sachen Sauberkeit. Ob in …",
    "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-01T23:55:39+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
-  },
-  {
-   "id": "ba-12122-987744221-S",
-   "title": "Bürokauffrau (m/w/d)",
-   "employer": "persona service AG & Co. KG",
-   "type": "buero",
-   "minAge": 18,
-   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
-   "city": "Grefrath, Niederrhein",
-   "address": "47929 Grefrath, Niederrhein",
-   "lat": 51.340734,
-   "lng": 6.350354,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2027-01-04",
-   "published": "2026-12-01",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-987744221-S",
-   "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du bringst Erfahrung und Fachwissen mit – wir die passenden Perspektiven. Bei persona service erwarten dich abwechslungsreiche Aufgaben, ein professionelles Umfeld sowie Unternehmen, die dein Know-how schätzen. Starte mit uns deinen nächsten Karriereschritt – erstklassig, professionell und menschlich. ## Deine …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-01T23:55:39+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
-  },
-  {
-   "id": "ba-12122-988003657-S",
-   "title": "Chemikant (m/w/d)",
-   "employer": "persona service AG & Co. KG",
-   "type": "sonstiges",
-   "minAge": 18,
-   "ageReason": "Nachtarbeit, Führerschein oder ausdrücklich ab 18",
-   "city": "Kempen, Niederrhein",
-   "address": "47906 Kempen, Niederrhein",
-   "lat": 51.379641,
-   "lng": 6.444933,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-12-02",
-   "published": "2026-12-02",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988003657-S",
-   "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
+   "firstSeen": "2026-12-07T16:46:35+01:00",
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988449911-S",
@@ -293,7 +269,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988186132-S",
@@ -410,10 +386,10 @@
    "published": "2026-12-04",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988409276-S",
    "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - du kommissionierst Metallschienen nach Auftrag und stellst die benötigten Mengen zusammen - mit dem Schiebewagen …",
+   "description": "#### Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - du kommissionierst Metallschienen nach Auftrag und stellst die benötigten Mengen zusammen - mit dem Schiebewagen …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-13465-00021a6a7dd001-S",
@@ -437,7 +413,7 @@
    "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. In der WISAG Sicherheit & Service sind wir auf Sicherheitsdienstleistungen und …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988573097-S",
@@ -461,7 +437,31 @@
    "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - du schneidest Holz mithilfe von Maschinen passgenau nach Vorgabe zu - nach Zeichnung oder Auftrag stellst du die benötigten …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-06T14:47:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
+  },
+  {
+   "id": "ba-12122-988713755-S",
+   "title": "Industriemechaniker (m/w/d)",
+   "employer": "persona service AG & Co. KG",
+   "type": "sonstiges",
+   "minAge": 18,
+   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
+   "city": "Ratingen",
+   "address": "40472 Ratingen",
+   "lat": 51.270384,
+   "lng": 6.82374,
+   "hours": "",
+   "pay": "",
+   "payPerHour": null,
+   "period": "Weihnachtsferien",
+   "start": "2026-12-07",
+   "published": "2026-12-07",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988713755-S",
+   "contact": "über die Jobbörse der Arbeitsagentur",
+   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
+   "source": "Bundesagentur für Arbeit",
+   "firstSeen": "2026-12-07T16:46:35+01:00",
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988265125-S",
@@ -485,31 +485,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
-  },
-  {
-   "id": "ba-12122-987825425-S",
-   "title": "Industriemechaniker (m/w/d)",
-   "employer": "persona service AG & Co. KG",
-   "type": "sonstiges",
-   "minAge": 18,
-   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
-   "city": "Ratingen",
-   "address": "40472 Ratingen",
-   "lat": 51.270384,
-   "lng": 6.82374,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-12-02",
-   "published": "2026-12-02",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-987825425-S",
-   "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988280692-S",
@@ -560,30 +536,6 @@
    "lastSeen": "2026-12-04T06:20:52+01:00"
   },
   {
-   "id": "ba-12122-987743243-S",
-   "title": "Industriemechaniker (m/w/d)",
-   "employer": "persona service AG & Co. KG Niederlassung Mönchengladbach",
-   "type": "sonstiges",
-   "minAge": 18,
-   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
-   "city": "Mönchengladbach",
-   "address": "41061 Mönchengladbach",
-   "lat": 51.195248,
-   "lng": 6.436448,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-12-15",
-   "published": "2026-12-01",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-987743243-S",
-   "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-01T23:55:39+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
-  },
-  {
    "id": "ba-10001-1003281481-S",
    "title": "Internationale Nanny / Babysitter",
    "employer": "Native Nanny",
@@ -605,7 +557,7 @@
    "description": "Native Nanny sucht derzeit Nannys und Babysitter für unsere Familien in ganz Deutschland. Die Aufgaben der Kinderbetreuung bestehen aus: - **Kinderbetreuung:** Die primäre Verantwortung einer Nanny ist die liebevolle und sichere Betreuung der Kinder. Dies beinhaltet das Spielen, Vorlesen, Unterstützen bei …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-11T22:47:10+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988596914-S",
@@ -629,31 +581,7 @@
    "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - du verklebst Komponenten für Keramikverbundteile sauber und nach Vorgabe - keramische Platten legst du passgenau nach …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-06T14:47:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
-  },
-  {
-   "id": "ba-13465-00021a6a6a5001-S",
-   "title": "Koch (m/w/d) Betriebskantine | Duisburg | Vollzeit",
-   "employer": "WISAG Job & Karriere GmbH & Co. KG",
-   "type": "sonstiges",
-   "minAge": 18,
-   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
-   "city": "Duisburg",
-   "address": "Kaiser-Wilhelm-Str. 100, 47166 Duisburg",
-   "lat": 51.491517,
-   "lng": 6.742047,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Nebenbei",
-   "start": "2026-12-02",
-   "published": "2026-12-02",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6a6a5001-S",
-   "contact": "+49 173 7689759",
-   "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. In der WISAG Business Catering sind wir auf facettenreiche Gastronomieleistungen …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988460719-S",
@@ -670,14 +598,14 @@
    "pay": "",
    "payPerHour": null,
    "period": "Weihnachtsferien",
-   "start": "2026-12-05",
+   "start": "2026-12-07",
    "published": "2026-12-05",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988460719-S",
    "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
+   "description": "#### Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben - …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-987987563-S",
@@ -704,30 +632,6 @@
    "lastSeen": "2026-12-04T06:20:52+01:00"
   },
   {
-   "id": "ba-13465-00021a6a6c0001-S",
-   "title": "Küchen- und Servicekraft (m/w/d) für die Essensausgabe | Teilzeit",
-   "employer": "WISAG Job & Karriere GmbH & Co. KG",
-   "type": "gastro",
-   "minAge": 18,
-   "ageReason": "Nachtarbeit, Führerschein oder ausdrücklich ab 18",
-   "city": "Düsseldorf",
-   "address": "Ulmenstraße 99, 40476 Düsseldorf",
-   "lat": 51.250104,
-   "lng": 6.78219,
-   "hours": "20 Std. pro Woche",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-12-02",
-   "published": "2026-12-02",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6a6c0001-S",
-   "contact": "+49 173 7689759",
-   "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. In der WISAG Business Catering sind wir auf facettenreiche Gastronomieleistungen …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
-  },
-  {
    "id": "ba-13465-00021a6a72c001-S",
    "title": "Küchenhilfe als Springer mit Führerschein (m/w/d) Raum Duisburg",
    "employer": "WISAG Job & Karriere GmbH & Co. KG",
@@ -742,14 +646,14 @@
    "pay": "",
    "payPerHour": null,
    "period": "Weihnachtsferien",
-   "start": "2026-12-03",
-   "published": "2026-12-03",
+   "start": "2026-12-07",
+   "published": "2026-12-07",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6a72c001-S",
    "contact": "+49 173 7689759",
    "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. In der WISAG Business Catering sind wir auf facettenreiche Gastronomieleistungen …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-04T06:20:52+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-986744790-S",
@@ -773,7 +677,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-26T14:59:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988210729-S",
@@ -797,7 +701,7 @@
    "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - du kommissionierst Kleidungsstücke anhand von Auftragslisten oder Scannerangaben und stellst die Ware für den Versand …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-04T06:20:52+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988053940-S",
@@ -896,6 +800,30 @@
    "lastSeen": "2026-12-05T14:28:46+01:00"
   },
   {
+   "id": "ba-12122-988781059-S",
+   "title": "Maler und Lackierer (m/w/d)",
+   "employer": "persona service AG & Co. KG",
+   "type": "sonstiges",
+   "minAge": 18,
+   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
+   "city": "Kempen, Niederrhein",
+   "address": "47906 Kempen, Niederrhein",
+   "lat": 51.379641,
+   "lng": 6.444933,
+   "hours": "",
+   "pay": "",
+   "payPerHour": null,
+   "period": "Weihnachtsferien",
+   "start": "2026-12-07",
+   "published": "2026-12-07",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988781059-S",
+   "contact": "über die Jobbörse der Arbeitsagentur",
+   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
+   "source": "Bundesagentur für Arbeit",
+   "firstSeen": "2026-12-07T16:46:35+01:00",
+   "lastSeen": "2026-12-07T16:46:35+01:00"
+  },
+  {
    "id": "ba-12122-988007296-S",
    "title": "Maschinen- und Anlagenführer (m/w/d)",
    "employer": "persona service AG & Co. KG",
@@ -917,7 +845,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-987987297-S",
@@ -944,52 +872,28 @@
    "lastSeen": "2026-12-06T14:47:46+01:00"
   },
   {
-   "id": "ba-12122-986897504-S",
-   "title": "Maschinenbediener Abfüllung (m/w/d)",
-   "employer": "persona service AG & Co. KG Niederlassung Mönchengladbach",
-   "type": "lager",
-   "minAge": 18,
-   "ageReason": "keine Hinweise, dass Jugendliche angesprochen sind",
-   "city": "Korschenbroich",
-   "address": "41352 Korschenbroich",
-   "lat": 51.180827,
-   "lng": 6.543232,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-12-01",
-   "published": "2026-11-27",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-986897504-S",
-   "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - in deiner Rolle bedienst und überwachst du die Maschinen und Anlagen in den Abfüllbereichen (Flasche, KEG, Syphon, Dose) - …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-11-27T14:58:53+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
-  },
-  {
-   "id": "ba-12122-986424419-S",
-   "title": "Maschinenhelfer (m/w/d)",
+   "id": "ba-12122-988751473-S",
+   "title": "Maschineneinrichter Konventionell/CNC (m/w/d)",
    "employer": "persona service AG & Co. KG",
-   "type": "lager",
+   "type": "sonstiges",
    "minAge": 18,
    "ageReason": "keine Hinweise, dass Jugendliche angesprochen sind",
-   "city": "Düsseldorf",
-   "address": "40227 Düsseldorf",
-   "lat": 51.21266,
-   "lng": 6.804248,
+   "city": "Neuss",
+   "address": "41468 Neuss",
+   "lat": 51.16899,
+   "lng": 6.753266,
    "hours": "",
    "pay": "",
    "payPerHour": null,
    "period": "Weihnachtsferien",
-   "start": "2026-11-25",
-   "published": "2026-11-25",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-986424419-S",
+   "start": "2026-12-07",
+   "published": "2026-12-07",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988751473-S",
    "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - in deiner Rolle bestückst du CNC-Maschinen mit Werkstücken und entnimmst die fertigen Teile - dir obliegt die Überwachung …",
+   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-11-25T15:33:06+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
+   "firstSeen": "2026-12-07T16:46:35+01:00",
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988347049-S",
@@ -1037,7 +941,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988460238-S",
@@ -1088,30 +992,6 @@
    "lastSeen": "2026-12-05T14:28:46+01:00"
   },
   {
-   "id": "ba-12122-987814979-S",
-   "title": "Medizinisch-technische Laborassistenz (m/w/d)",
-   "employer": "persona service AG & Co. KG Niederlassung Mönchengladbach",
-   "type": "sonstiges",
-   "minAge": 18,
-   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
-   "city": "Mönchengladbach",
-   "address": "41169 Mönchengladbach",
-   "lat": 51.202084,
-   "lng": 6.348338,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-12-02",
-   "published": "2026-12-02",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-987814979-S",
-   "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du bringst Erfahrung und Fachwissen mit – wir die passenden Perspektiven. Bei persona service erwarten dich abwechslungsreiche Aufgaben, ein professionelles Umfeld sowie Unternehmen, die dein Know-how schätzen. Starte mit uns deinen nächsten Karriereschritt – erstklassig, professionell und menschlich. ## Deine …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
-  },
-  {
    "id": "ba-12122-988203021-S",
    "title": "Metallbauer (m/w/d)",
    "employer": "persona service AG & Co. KG",
@@ -1133,7 +1013,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-04T06:20:52+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988554218-S",
@@ -1181,7 +1061,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-06T14:47:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988462878-S",
@@ -1205,7 +1085,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988272265-S",
@@ -1253,7 +1133,7 @@
    "description": "Jobangebote bei dir vor Ort. Minijob, Nebenjob, Teilzeitjob - Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-11T22:47:10+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988409019-S",
@@ -1274,10 +1154,10 @@
    "published": "2026-12-04",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988409019-S",
    "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - in deiner Rolle fädelst du Kunststoffkatheter in eine Maschine ein - du markierst die Katheter mithilfe von „Stempeln” …",
+   "description": "#### Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - in deiner Rolle fädelst du Kunststoffkatheter in eine Maschine ein - du markierst die Katheter mithilfe von „Stempeln” farbig …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-987779415-S",
@@ -1376,30 +1256,6 @@
    "lastSeen": "2026-12-04T06:20:52+01:00"
   },
   {
-   "id": "ba-12122-986425206-S",
-   "title": "Produktionshelfer (m/w/d)",
-   "employer": "persona service AG & Co. KG",
-   "type": "lager",
-   "minAge": 18,
-   "ageReason": "keine Hinweise, dass Jugendliche angesprochen sind",
-   "city": "Düsseldorf",
-   "address": "40227 Düsseldorf",
-   "lat": 51.21266,
-   "lng": 6.804248,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-11-25",
-   "published": "2026-11-25",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-986425206-S",
-   "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - in deiner Rolle unterstützt du bei allgemeinen Tätigkeiten in der Produktion - dir obliegen einfache Montage- und …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-11-25T15:33:06+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
-  },
-  {
    "id": "ba-12122-988260560-S",
    "title": "Produktionsmitarbeiter (m/w/d)",
    "employer": "persona service AG & Co. KG",
@@ -1424,30 +1280,6 @@
    "lastSeen": "2026-12-06T14:47:46+01:00"
   },
   {
-   "id": "ba-12122-986837342-S",
-   "title": "Produktionsmitarbeiter (m/w/d)",
-   "employer": "persona service AG & Co. KG",
-   "type": "lager",
-   "minAge": 18,
-   "ageReason": "keine Hinweise, dass Jugendliche angesprochen sind",
-   "city": "Düsseldorf",
-   "address": "40227 Düsseldorf",
-   "lat": 51.21266,
-   "lng": 6.804248,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-11-27",
-   "published": "2026-11-27",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-986837342-S",
-   "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - du montierst Keramikteile nach Vorgabe und setzt einzelne Bauteile sorgfältig zu fertigen Baugruppen zusammen - teile legst …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-11-27T14:58:53+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
-  },
-  {
    "id": "ba-12122-987809340-S",
    "title": "QS-Prüfer",
    "employer": "persona service AG & Co. KG",
@@ -1469,55 +1301,55 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
-   "id": "ba-16195-0069047001-S",
-   "title": "Referent Employer Branding (w/m/d)",
-   "employer": "Actemium Service GmbH",
+   "id": "ba-12122-988788078-S",
+   "title": "Qualitätsprüfer (m/w/d)",
+   "employer": "persona service AG & Co. KG",
    "type": "sonstiges",
    "minAge": 18,
    "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
-   "city": "Düsseldorf",
-   "address": "Theodorstr. 182, 40472 Düsseldorf",
-   "lat": 51.27315,
-   "lng": 6.812749,
+   "city": "Neuss",
+   "address": "41460 Neuss",
+   "lat": 51.207861,
+   "lng": 6.70096,
    "hours": "",
    "pay": "",
    "payPerHour": null,
-   "period": "Nebenbei",
-   "start": "2026-12-01",
-   "published": "2026-11-27",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16195-0069047001-S",
+   "period": "Weihnachtsferien",
+   "start": "2026-12-07",
+   "published": "2026-12-07",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988788078-S",
    "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "**Du möchtest Employer Branding aktiv gestalten und eine starke Arbeitgebermarke für unterschiedliche Zielgruppen und Unternehmensbereiche weiterentwickeln? Dann bist Du bei Actemium genau richtig!** **Das erwartet Dich** * Als Teil des Marketingteams **arbeitest Du eng mit HR sowie unseren Recruiter:innen zusammen …",
+   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-11-28T14:13:12+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
+   "firstSeen": "2026-12-07T16:46:35+01:00",
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
-   "id": "ba-13465-00021a6a55b001-S",
-   "title": "Reinigungskraft (m/w/d) Büro",
-   "employer": "WISAG Job & Karriere GmbH & Co. KG",
-   "type": "buero",
+   "id": "ba-12122-988775454-S",
+   "title": "Reinigungskraft (m/w/d)",
+   "employer": "persona service AG & Co. KG Niederlassung Mönchengladbach",
+   "type": "sonstiges",
    "minAge": 18,
-   "ageReason": "Nachtarbeit, Führerschein oder ausdrücklich ab 18",
-   "city": "Duisburg",
-   "address": "47269 Duisburg",
-   "lat": 51.360439,
-   "lng": 6.788553,
+   "ageReason": "keine Hinweise, dass Jugendliche angesprochen sind",
+   "city": "Korschenbroich",
+   "address": "41352 Korschenbroich",
+   "lat": 51.180827,
+   "lng": 6.543232,
    "hours": "",
    "pay": "",
    "payPerHour": null,
-   "period": "Nebenbei",
-   "start": "2026-11-30",
-   "published": "2026-11-30",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6a55b001-S",
+   "period": "Weihnachtsferien",
+   "start": "2027-01-11",
+   "published": "2026-12-07",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988775454-S",
    "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. Unsere Spezialisten der WISAG Gebäudereinigung setzen Maßstäbe in Sachen Sauberkeit. Ob in …",
+   "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - in deiner Rolle sorgst du für ein einwandfreies Erscheinungsbild unseres Hauses - du reinigst und pflegst die dir …",
    "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-11-27T14:58:53+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
+   "firstSeen": "2026-12-07T16:46:35+01:00",
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-13465-00021a6a6b7001-S",
@@ -1541,7 +1373,7 @@
    "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. Unsere Spezialisten der WISAG Gebäudereinigung setzen Maßstäbe in Sachen Sauberkeit. Ob in …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-10001-1003277887-S",
@@ -1565,7 +1397,7 @@
    "description": "**Über uns:** Bei KKS Gebäudeservice bist Du Teil eines Teams, das täglich dafür sorgt, dass Gebäude, Anlagen und Außenbereiche in bestem Zustand bleiben. Ob Gebäudereinigung, Hausmeisterservice, Grünanlagenpflege oder technische Dienstleistungen – Deine Arbeit leistet einen wichtigen Beitrag für unsere Kunden. Wir …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-11T22:47:10+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-987396110-S",
@@ -1613,7 +1445,7 @@
    "description": "#### ​ Du bringst Erfahrung und Fachwissen mit – wir die passenden Perspektiven. Bei persona service erwarten dich abwechslungsreiche Aufgaben, ein professionelles Umfeld sowie Unternehmen, die dein Know-how schätzen. Starte mit uns deinen nächsten Karriereschritt – erstklassig, professionell und menschlich. ## Deine …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988231712-S",
@@ -1709,7 +1541,31 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
+  },
+  {
+   "id": "ba-12122-988766335-S",
+   "title": "Schweißer (m/w/d)",
+   "employer": "persona service AG & Co. KG",
+   "type": "sonstiges",
+   "minAge": 18,
+   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
+   "city": "Ratingen",
+   "address": "40472 Ratingen",
+   "lat": 51.270384,
+   "lng": 6.82374,
+   "hours": "",
+   "pay": "",
+   "payPerHour": null,
+   "period": "Weihnachtsferien",
+   "start": "2026-12-07",
+   "published": "2026-12-07",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988766335-S",
+   "contact": "über die Jobbörse der Arbeitsagentur",
+   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
+   "source": "Bundesagentur für Arbeit",
+   "firstSeen": "2026-12-07T16:46:35+01:00",
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-987979460-S",
@@ -1733,7 +1589,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-987823041-S",
@@ -1781,31 +1637,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
-  },
-  {
-   "id": "ba-13465-00021a6a4cc001-S",
-   "title": "Servicekraft (m/w/d) für Konferenzgeschäft | Düsseldorf",
-   "employer": "WISAG Job & Karriere GmbH & Co. KG",
-   "type": "gastro",
-   "minAge": 18,
-   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
-   "city": "Düsseldorf",
-   "address": "40468 Düsseldorf",
-   "lat": 51.272551,
-   "lng": 6.773587,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-11-30",
-   "published": "2026-11-27",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6a4cc001-S",
-   "contact": "+49 173 7689759",
-   "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. In der WISAG Business Catering sind wir auf facettenreiche Gastronomieleistungen …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-11-26T14:59:43+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-13465-00021a6a480001-S",
@@ -1829,7 +1661,7 @@
    "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. In der WISAG Sicherheit & Service sind wir auf Sicherheitsdienstleistungen und …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-26T14:59:43+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-13465-00021a6a310001-S",
@@ -1853,7 +1685,7 @@
    "description": "Willkommen bei der WISAG … einem der führenden Dienstleistungsunternehmen in Deutschland für die Bereiche: Aviation, Facility und Industrie. Mehr als 60.000 Mitarbeiterinnen und Mitarbeiter sind Tag für Tag bei uns im Einsatz. In der WISAG Sicherheit & Service sind wir auf Sicherheitsdienstleistungen und …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-24T15:57:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988452594-S",
@@ -1877,7 +1709,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988409590-S",
@@ -1901,7 +1733,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988578881-S",
@@ -1925,7 +1757,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-06T14:47:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988271199-S",
@@ -1949,7 +1781,7 @@
    "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - du be- und entlädst Lkw mit dem Stapler - Gebinde verlädst du sicher ins Hochregal - du übernimmst allgemeine …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988217997-S",
@@ -2069,7 +1901,7 @@
    "description": "Jobangebote bei dir vor Ort. Minijob, Nebenjob, Teilzeitjob - Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-11T22:47:10+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-10001-1000641774-S",
@@ -2093,7 +1925,7 @@
    "description": "Jobangebote bei dir vor Ort. Minijob, Nebenjob, Teilzeitjob - Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-11T22:47:10+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-10001-1000641796-S",
@@ -2117,7 +1949,7 @@
    "description": "Jobangebote bei dir vor Ort. Minijob, Nebenjob, Teilzeitjob - Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-11T22:47:10+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-10001-1001054175-S",
@@ -2141,7 +1973,7 @@
    "description": "Jobangebote bei dir vor Ort. Minijob, Nebenjob, Teilzeitjob - Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-11T22:47:10+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-10001-1003038368-S",
@@ -2165,7 +1997,7 @@
    "description": "Minijob, Teilzeitjob oder Vollzeitjob bei dir vor Ort. Zeitung austragen in der Frühzustellung, Nachtarbeit. Stellenangebote auf dem Jobportal Zustellerkom. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-11T22:47:10+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-10001-1003038251-S",
@@ -2189,31 +2021,7 @@
    "description": "Minijob, Teilzeitjob oder Vollzeitjob bei dir vor Ort. Zeitung austragen in der Frühzustellung, Nachtarbeit. Stellenangebote auf dem Jobportal Zustellerkom. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-11T22:47:10+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
-  },
-  {
-   "id": "ba-12122-987711162-S",
-   "title": "Verkäufer (m/w/d)",
-   "employer": "persona service AG & Co. KG",
-   "type": "sonstiges",
-   "minAge": 18,
-   "ageReason": "keine Hinweise, dass Jugendliche angesprochen sind",
-   "city": "Moers",
-   "address": "47441 Moers",
-   "lat": 51.447353,
-   "lng": 6.628149,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-12-01",
-   "published": "2026-12-01",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-987711162-S",
-   "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - du berätst Kundinnen und Kunden freundlich und verkaufst Produkte in verschiedenen Abteilungen, zum Beispiel Obst und …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-01T23:55:39+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988357058-S",
@@ -2237,7 +2045,7 @@
    "description": "#### ​ Du bringst Erfahrung und Fachwissen mit – wir die passenden Perspektiven. Bei persona service erwarten dich abwechslungsreiche Aufgaben, ein professionelles Umfeld sowie Unternehmen, die dein Know-how schätzen. Starte mit uns deinen nächsten Karriereschritt – erstklassig, professionell und menschlich. ## Deine …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-10001-1003281492-S",
@@ -2261,7 +2069,7 @@
    "description": "**Native Nanny** ist auf internationale Kinderbetreuung in ganz Deutschland spezialisiert. Wir bringen Familien mit engagierten, qualifizierten Kinderbetreuer*innen zusammen – und helfen Nannys, Babysitter*innen und Tutor*innen mit internationalem Hintergrund, die passende Familie zu finden. Aktuell suchen wir …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-11-11T22:47:10+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-987751674-S",
@@ -2302,38 +2110,14 @@
    "pay": "",
    "payPerHour": null,
    "period": "Weihnachtsferien",
-   "start": "2026-12-04",
+   "start": "2026-12-07",
    "published": "2026-12-04",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988394115-S",
    "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
+   "description": "#### Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben - …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
-  },
-  {
-   "id": "ba-12122-986779253-S",
-   "title": "Werkstoffprüfer Sichtprüfung (m/w/d)",
-   "employer": "persona service AG & Co.KG",
-   "type": "sonstiges",
-   "minAge": 18,
-   "ageReason": "verlangt Studium, Abitur oder Berufserfahrung",
-   "city": "Mülheim an der Ruhr",
-   "address": "45473 Mülheim an der Ruhr",
-   "lat": 51.443196,
-   "lng": 6.89355,
-   "hours": "",
-   "pay": "",
-   "payPerHour": null,
-   "period": "Weihnachtsferien",
-   "start": "2026-12-02",
-   "published": "2026-12-02",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-986779253-S",
-   "contact": "über die Jobbörse der Arbeitsagentur",
-   "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
-   "source": "Bundesagentur für Arbeit",
-   "firstSeen": "2026-12-03T05:06:43+01:00",
-   "lastSeen": "2026-12-03T05:06:43+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988460510-S",
@@ -2357,7 +2141,7 @@
    "description": "#### ​ Du weißt, was du kannst – und suchst einen Arbeitgeber, der das genauso sieht? Bei persona service bekommst du den Job, der zu deiner Erfahrung passt. Ob im Handwerk, in der Industrie oder in einer anderen Branche: Wir sorgen dafür, dass deine Leistung gesehen und dein Einsatz geschätzt wird. ## Deine Aufgaben …",
    "source": "Bundesagentur für Arbeit",
    "firstSeen": "2026-12-05T14:28:46+01:00",
-   "lastSeen": "2026-12-06T14:47:46+01:00"
+   "lastSeen": "2026-12-07T16:46:35+01:00"
   },
   {
    "id": "ba-12122-988261930-S",
