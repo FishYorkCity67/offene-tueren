@@ -2,8 +2,8 @@
  "version": 1,
  "feed": "freizeit",
  "title": "Freizeit & Events",
- "generated": "2026-12-12T20:46:51+01:00",
- "count": 30,
+ "generated": "2026-12-13T20:12:54+01:00",
+ "count": 26,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
   {
@@ -63,9 +63,9 @@
    "daily": false
   },
   {
-   "id": "7b0a4ca1b19eed",
+   "id": "491a4f69f1d00e",
    "title": "Düsseldorfer Weihnachtsmarkt",
-   "org": "www.visitduesseldorf.de",
+   "org": "Düsseldorfer Weihnachtsmarkt",
    "category": "saisonal",
    "start": "2026-11-19T11:00:00+01:00",
    "end": "2026-12-30T15:00:00+01:00",
@@ -83,7 +83,7 @@
     "https://www.visitduesseldorf.de/event/duesseldorfer-weihnachtsmarkt-c632015b44"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -114,7 +114,7 @@
     "https://www.krefeld.de/miks-weihnachtsmarkt-made-krefeld"
    ],
    "firstSeen": "2026-11-20T14:04:38+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -178,63 +178,6 @@
    "daily": false
   },
   {
-   "id": "770568b193a4fa",
-   "title": "Museum und Weihnachtsmarkt: Tagesfahrt nach Frankfurt",
-   "org": "Krefeld",
-   "category": "saisonal",
-   "start": "2026-12-12T07:30:00+01:00",
-   "end": "2026-12-12T23:59:00+01:00",
-   "allDay": false,
-   "address": "",
-   "city": "Krefeld",
-   "lat": 51.326021,
-   "lng": 6.569501,
-   "url": "https://www.krefeld.de/museum-und-weihnachtsmarkt-tagesfahrt-nach-frankfurt",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "| Krefeld Museum und Weihnachtsmarkt: Tagesfahrt nach Frankfurt Die VHS hat kurzfristig eine Tagesfahrt ins Frankfurter Städel Museum ins Programm aufgenommen: Am Samstag, 12. Dezember, können Interessierte die viel …",
-   "sources": [
-    "https://www.krefeld.de/museum-und-weihnachtsmarkt-tagesfahrt-nach-frankfurt"
-   ],
-   "firstSeen": "2026-12-11T22:00:09+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "",
-   "daily": false
-  },
-  {
-   "id": "7f3d6c50bcafd8",
-   "title": "Adventsmarkt auf dem Tuppenhof",
-   "org": "Tuppenhof",
-   "category": "saisonal",
-   "start": "2026-12-12T12:00:00+01:00",
-   "end": "2026-12-13T19:00:00+01:00",
-   "allDay": false,
-   "address": "Tuppenhof",
-   "city": "",
-   "lat": 51.209206,
-   "lng": 6.579404,
-   "url": "https://www.tuppenhof.de/event-reader/adventsmarkt-auf-dem-tuppenhof-2.html",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "Adventsmarkt auf dem Tuppenhof; Foto: Klaus Stevens Der kleine und feine Weihnachtsmarkt in Kaarst Im Trubel des Weihnachtsmarktes nehmen wir uns eine kreative Auszeit und drucken Weihnachts-Motive. Weihnachts-Drucken für Groß und Klein: 14:00 – 17:00 Uhr Foto: Klaus Stevens",
-   "sources": [
-    "https://www.tuppenhof.de/event-reader/adventsmarkt-auf-dem-tuppenhof-2.html",
-    "https://www.tuppenhof.de/"
-   ],
-   "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-11T22:00:09+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "",
-   "daily": false
-  },
-  {
    "id": "e3752165d1687b",
    "title": "Familientag",
    "org": "Kunstverein für die Rheinlande und Westfalen",
@@ -263,63 +206,6 @@
    "daily": false
   },
   {
-   "id": "fcffdb3c102d4b",
-   "title": "Adventsmarkt auf dem Tuppenhof",
-   "org": "Tuppenhof",
-   "category": "saisonal",
-   "start": "2026-12-13T11:00:00+01:00",
-   "end": "2026-12-13T18:00:00+01:00",
-   "allDay": false,
-   "address": "Tuppenhof",
-   "city": "",
-   "lat": 51.209206,
-   "lng": 6.579404,
-   "url": "https://www.tuppenhof.de/event-reader/adventsmarkt-auf-dem-tuppenhof-3.html",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "Adventsmarkt auf dem Tuppenhof; Foto: Klaus Stevens Der kleine und feine Weihnachtsmarkt in Kaarst Im Trubel des Weihnachtsmarktes nehmen wir uns eine kreative Auszeit und basteln Dekoratives für das Fest. Weihnachts-Dekoration für die ganze Familie: 14:00 – 17:00 Uhr Foto: …",
-   "sources": [
-    "https://www.tuppenhof.de/event-reader/adventsmarkt-auf-dem-tuppenhof-3.html",
-    "https://www.tuppenhof.de/"
-   ],
-   "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-11T22:00:09+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "die ganze Familie: 14:00 – 17:00 Uhr",
-   "daily": false
-  },
-  {
-   "id": "6bfb49b9c58c36",
-   "title": "Märkte, Kirmes & Shopping",
-   "org": "Krefeld",
-   "category": "saisonal",
-   "start": "2026-12-13T18:30:00+01:00",
-   "end": "2026-12-13T19:30:00+01:00",
-   "allDay": false,
-   "address": "",
-   "city": "Krefeld",
-   "lat": 51.326021,
-   "lng": 6.569501,
-   "url": "https://www.krefeld.de/taxonomy/term/1044",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "| Krefeld Märkte, Kirmes & Shopping Vorlesen © Die 3 Liköre 27. November 2026, 18:30 Uhr - 19:30 Uhr 13. Dezember 2026, 18:30 Uhr - 19:30 Uhr Die 3 Liköre auf dem MIKS Weihnachtsmarkt Die Band \"Die 3 Liköre\" sorgt für …",
-   "sources": [
-    "https://www.krefeld.de/taxonomy/term/1044"
-   ],
-   "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "Donnerstag von 17-21 Uhr",
-   "daily": false
-  },
-  {
    "id": "72f3999a206ec7",
    "title": "Crefelder Weihnachtsmarkt 2.0",
    "org": "Krefeld",
@@ -341,7 +227,7 @@
     "https://www.krefeld.de/aussteller-und-gastronomen-fuer-weihnachtsmarkt-made-krefeld-gesucht"
    ],
    "firstSeen": "2026-11-22T13:40:03+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -579,17 +465,17 @@
    "daily": false
   },
   {
-   "id": "e06e0436a6d4e5",
+   "id": "85592bd5bec507",
    "title": "Rheinkirmes in Düsseldorf",
-   "org": "www.visitduesseldorf.de",
+   "org": "Rheinkirmes Düsseldorf 2026",
    "category": "saisonal",
    "start": "2027-07-25T00:00:00+02:00",
    "end": "2027-07-25T23:59:00+02:00",
    "allDay": true,
    "address": "",
    "city": "Düsseldorf",
-   "lat": 51.225402,
-   "lng": 6.776314,
+   "lat": 51.227643,
+   "lng": 6.765399,
    "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf",
    "minAge": null,
    "audience": "alle",
@@ -599,7 +485,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -655,7 +541,7 @@
     "https://www.krefeld.de/kitsch-kunst-co-am-19-september"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -684,7 +570,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -712,7 +598,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-25T15:32:24+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -741,7 +627,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
    ],
    "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -777,9 +663,9 @@
    "daily": false
   },
   {
-   "id": "33ac458bb8ad37",
+   "id": "ee67c539f26251",
    "title": "Häufig gestellte Fragen",
-   "org": "www.visitduesseldorf.de",
+   "org": "Häufig gestellte Fragen",
    "category": "saisonal",
    "start": "2027-11-22T11:00:00+01:00",
    "end": "2027-11-22T15:00:00+01:00",
@@ -797,7 +683,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
    ],
    "firstSeen": "2026-11-30T16:39:16+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -826,7 +712,7 @@
     "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -854,7 +740,7 @@
     "https://www.krefeld.de/tradition-40-linner-weihnachtsmarkt"
    ],
    "firstSeen": "2026-12-06T14:39:15+01:00",
-   "lastSeen": "2026-12-12T20:46:51+01:00",
+   "lastSeen": "2026-12-13T20:12:54+01:00",
    "verified": false,
    "free": true,
    "price": "",
