@@ -2,7 +2,7 @@
  "version": 1,
  "feed": "offene-tueren",
  "title": "Tag der offenen Tür",
- "generated": "2026-12-16T01:29:19+01:00",
+ "generated": "2026-12-16T16:27:40+01:00",
  "count": 60,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
@@ -27,7 +27,7 @@
     "https://tu-dresden.de/studium/vor-dem-studium/termine/termine/studienmesse-studierbar"
    ],
    "firstSeen": "2026-11-13T13:19:29+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -342,7 +342,7 @@
     "https://tu-dresden.de/unilive"
    ],
    "firstSeen": "2026-12-07T16:37:28+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -398,7 +398,7 @@
     "https://studieren.de/studium-veranstaltungen.t-0.s-12.html"
    ],
    "firstSeen": "2026-11-23T15:50:49+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -791,7 +791,7 @@
     "https://www.uni-giessen.de/de/ueber-uns/veranstaltungen/sonstige/hit"
    ],
    "firstSeen": "2026-11-12T01:50:27+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -847,7 +847,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1045,7 +1045,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1073,7 +1073,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1157,7 +1157,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1185,7 +1185,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-13T13:19:29+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1213,7 +1213,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1241,7 +1241,7 @@
     "https://www.heidelberg.de/hd,Lde/HD/Lernen+und+Forschen/termine.html"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -1353,7 +1353,7 @@
     "https://www.aubi-plus.de/messe/azubi-studientage-koblenz-2027-9162/"
    ],
    "firstSeen": "2026-11-11T21:50:22+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -1690,7 +1690,7 @@
     "https://studieren.de/offener-campustag.veranstaltungshinweis.t-0.event-195990.html"
    ],
    "firstSeen": "2026-11-23T15:50:49+01:00",
-   "lastSeen": "2026-12-16T01:29:19+01:00",
+   "lastSeen": "2026-12-16T16:27:40+01:00",
    "verified": false,
    "free": null,
    "price": "",
