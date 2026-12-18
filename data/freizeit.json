@@ -2,8 +2,8 @@
  "version": 1,
  "feed": "freizeit",
  "title": "Freizeit & Events",
- "generated": "2026-12-17T12:01:46+01:00",
- "count": 25,
+ "generated": "2026-12-18T11:38:08+01:00",
+ "count": 26,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
   {
@@ -70,7 +70,7 @@
    "start": "2026-11-19T11:00:00+01:00",
    "end": "2026-12-30T15:00:00+01:00",
    "allDay": false,
-   "address": "",
+   "address": "40213 Düsseldorf",
    "city": "Düsseldorf",
    "lat": 51.225402,
    "lng": 6.776314,
@@ -83,7 +83,7 @@
     "https://www.visitduesseldorf.de/event/duesseldorfer-weihnachtsmarkt-c632015b44"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -114,11 +114,39 @@
     "https://www.krefeld.de/miks-weihnachtsmarkt-made-krefeld"
    ],
    "firstSeen": "2026-11-20T14:04:38+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": null,
    "price": "",
    "openingHours": "Donnerstag von 17-21 Uhr",
+   "daily": false
+  },
+  {
+   "id": "0e36ecb06ed52d",
+   "title": "Weihnachtsmarkt",
+   "org": "Krefeld",
+   "category": "saisonal",
+   "start": "2026-12-18T00:00:00+01:00",
+   "end": "2026-12-20T23:59:00+01:00",
+   "allDay": true,
+   "address": "Hafelsstr. 16, 47807 Krefeld",
+   "city": "Krefeld",
+   "lat": 51.306312,
+   "lng": 6.58741,
+   "url": "https://www.krefeld.de/fischelner-weihnachtsmarkt",
+   "minAge": null,
+   "audience": "alle",
+   "needsAdult": false,
+   "description": "Weihnachtsmarktes vom 18.12.26-20.12.26. Kommt gern vorbei, wir freuen uns auf euch ! · Vorlesen · ©",
+   "sources": [
+    "https://www.krefeld.de/fischelner-weihnachtsmarkt"
+   ],
+   "firstSeen": "2026-12-18T11:38:08+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
+   "verified": false,
+   "free": null,
+   "price": "",
+   "openingHours": "",
    "daily": false
   },
   {
@@ -143,7 +171,7 @@
     "https://www.krefeld.de/miks-weihnachtsmarkt-made-krefeld"
    ],
    "firstSeen": "2026-12-17T12:01:46+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -172,7 +200,7 @@
     "https://www.krefeld.de/aussteller-und-gastronomen-fuer-weihnachtsmarkt-made-krefeld-gesucht"
    ],
    "firstSeen": "2026-11-22T13:40:03+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -430,7 +458,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -486,7 +514,7 @@
     "https://www.krefeld.de/kitsch-kunst-co-am-19-september"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -515,7 +543,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -572,7 +600,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
    ],
    "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -628,7 +656,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
    ],
    "firstSeen": "2026-11-30T16:39:16+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -657,7 +685,7 @@
     "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -685,7 +713,7 @@
     "https://www.krefeld.de/taxonomy/term/1044"
    ],
    "firstSeen": "2026-12-14T22:04:50+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -713,7 +741,7 @@
     "https://www.krefeld.de/tradition-40-linner-weihnachtsmarkt"
    ],
    "firstSeen": "2026-12-06T14:39:15+01:00",
-   "lastSeen": "2026-12-17T12:01:46+01:00",
+   "lastSeen": "2026-12-18T11:38:08+01:00",
    "verified": false,
    "free": true,
    "price": "",
