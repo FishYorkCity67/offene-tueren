@@ -2,8 +2,8 @@
  "version": 1,
  "feed": "freizeit",
  "title": "Freizeit & Events",
- "generated": "2026-12-23T12:35:58+01:00",
- "count": 30,
+ "generated": "2026-12-24T12:39:23+01:00",
+ "count": 28,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
   {
@@ -83,72 +83,12 @@
     "https://www.visitduesseldorf.de/event/duesseldorfer-weihnachtsmarkt-c632015b44"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": null,
    "price": "",
    "openingHours": "Donnerstag, 24. Dezember) ist er von 11 bis 15 Uhr",
    "daily": true
-  },
-  {
-   "id": "5c7765b486ca51",
-   "title": "Glühwein-Clubbing auf dem Weihnachtsmarkt",
-   "org": "Krefeld",
-   "category": "saisonal",
-   "start": "2026-11-26T17:00:00+01:00",
-   "end": "2026-12-23T21:00:00+01:00",
-   "allDay": false,
-   "address": "Dionysiusplatz 1, 47798 Krefeld",
-   "city": "Krefeld",
-   "lat": 51.326021,
-   "lng": 6.569501,
-   "url": "https://www.krefeld.de/gluehwein-clubbing-auf-dem-weihnachtsmarkt",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "| Krefeld Glühwein-Clubbing auf dem Weihnachtsmarkt Beim Glühwein-Clubbing auf dem Krefelder Weihnachtsmarkt legen jeden Donnerstag von 17-21 Uhr zwei DJs chillige Clubsounds auf. Vorlesen © Stadtmarketing DJ legt in …",
-   "sources": [
-    "https://www.krefeld.de/gluehwein-clubbing-auf-dem-weihnachtsmarkt",
-    "https://www.krefeld.de/taxonomy/term/1044",
-    "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher",
-    "https://www.krefeld.de/miks-weihnachtsmarkt-made-krefeld"
-   ],
-   "firstSeen": "2026-11-20T14:04:38+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "Donnerstag von 17-21 Uhr",
-   "daily": false
-  },
-  {
-   "id": "72f3999a206ec7",
-   "title": "Crefelder Weihnachtsmarkt 2.0",
-   "org": "Krefeld",
-   "category": "saisonal",
-   "start": "2026-12-23T12:00:00+01:00",
-   "end": "2026-12-23T20:00:00+01:00",
-   "allDay": false,
-   "address": "47798 Krefeld",
-   "city": "Krefeld",
-   "lat": 51.331765,
-   "lng": 6.558186,
-   "url": "https://www.krefeld.de/crefelder-weihnachtsmarkt-20",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "| Krefeld Crefelder Weihnachtsmarkt 2.0 Was wäre die schönste Zeit des Jahres ohne gemütliche Stunden, nette Begegnungen und das gemeinsame Feiern mit Freunden, Kollegen und der Familie? Kommt vorbei, wir freuen uns …",
-   "sources": [
-    "https://www.krefeld.de/crefelder-weihnachtsmarkt-20",
-    "https://www.krefeld.de/aussteller-und-gastronomen-fuer-weihnachtsmarkt-made-krefeld-gesucht"
-   ],
-   "firstSeen": "2026-11-22T13:40:03+01:00",
-   "lastSeen": "2026-12-22T12:44:17+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "Sonntag-Donnerstag: 12-20 Uhr",
-   "daily": false
   },
   {
    "id": "d03ec4e50361a4",
@@ -484,7 +424,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -569,7 +509,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -597,7 +537,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -625,7 +565,7 @@
     "https://www.krefeld.de/kitsch-kunst-co-am-19-september"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -654,7 +594,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -682,7 +622,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-25T15:32:24+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -711,7 +651,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
    ],
    "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -767,7 +707,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
    ],
    "firstSeen": "2026-11-30T16:39:16+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -796,7 +736,7 @@
     "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -852,7 +792,7 @@
     "https://www.krefeld.de/tradition-40-linner-weihnachtsmarkt"
    ],
    "firstSeen": "2026-12-06T14:39:15+01:00",
-   "lastSeen": "2026-12-23T12:35:58+01:00",
+   "lastSeen": "2026-12-24T12:39:23+01:00",
    "verified": false,
    "free": true,
    "price": "",
