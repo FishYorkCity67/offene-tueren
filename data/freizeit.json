@@ -2,8 +2,8 @@
  "version": 1,
  "feed": "freizeit",
  "title": "Freizeit & Events",
- "generated": "2026-12-29T13:44:21+01:00",
- "count": 28,
+ "generated": "2026-12-30T12:58:10+01:00",
+ "count": 30,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
   {
@@ -27,7 +27,7 @@
     "https://museum-kaiserswerth.de/aktuelles/andrea-bertolt-mohr-rheinwaerts"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -83,7 +83,7 @@
     "https://www.visitduesseldorf.de/event/duesseldorfer-weihnachtsmarkt-c632015b44"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -111,7 +111,7 @@
     "https://www.duesseldorf.de/aktuelles/news"
    ],
    "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -147,6 +147,34 @@
    "daily": false
   },
   {
+   "id": "293586b855825e",
+   "title": "Familientag",
+   "org": "Kunstverein für die Rheinlande und Westfalen",
+   "category": "gratis",
+   "start": "2027-01-02T13:30:00+01:00",
+   "end": "2027-01-02T17:30:00+01:00",
+   "allDay": false,
+   "address": "Grabbeplatz 4, 40213 Düsseldorf",
+   "city": "Düsseldorf",
+   "lat": 51.227542,
+   "lng": 6.77578,
+   "url": "https://www.kunsthalle-duesseldorf.de/",
+   "minAge": null,
+   "audience": "alle",
+   "needsAdult": false,
+   "description": "Samstag, 2. Januar 2027, 13.30–17.30 Uhr · Im Eintrittspreis inbegriffen · zum Kalender",
+   "sources": [
+    "https://www.kunsthalle-duesseldorf.de/"
+   ],
+   "firstSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "verified": false,
+   "free": true,
+   "price": "",
+   "openingHours": "",
+   "daily": false
+  },
+  {
    "id": "76edd914d12b34",
    "title": "Ferienaktion: Light Painting",
    "org": "LVR Industriemuseum Cromford",
@@ -175,6 +203,35 @@
    "daily": false
   },
   {
+   "id": "70c452cb022c09",
+   "title": "Familientag",
+   "org": "Kunstverein für die Rheinlande und Westfalen",
+   "category": "gratis",
+   "start": "2027-01-10T11:00:00+01:00",
+   "end": "2027-01-10T18:00:00+01:00",
+   "allDay": false,
+   "address": "Grabbeplatz 4, 40213 Düsseldorf",
+   "city": "Düsseldorf",
+   "lat": 51.227542,
+   "lng": 6.77578,
+   "url": "https://www.kunsthalle-duesseldorf.de/kalender/2027-01-10-familientag/",
+   "minAge": null,
+   "audience": "alle",
+   "needsAdult": false,
+   "description": "Familientag · Sonntag, 10. Januar 2027 · 11–18 Uhr",
+   "sources": [
+    "https://www.kunsthalle-duesseldorf.de/kalender/2027-01-10-familientag/",
+    "https://www.kunsthalle-duesseldorf.de/"
+   ],
+   "firstSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "verified": false,
+   "free": true,
+   "price": "",
+   "openingHours": "",
+   "daily": false
+  },
+  {
    "id": "2b60cde42b4642",
    "title": "»Beste Freunde« Familientag – Beste Freunde!",
    "org": "Clemens Sels Museum Neuss",
@@ -198,7 +255,7 @@
     "https://clemens-sels-museum-neuss.de/kalender/familienfuehrung-22-11-2026"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -284,7 +341,7 @@
     "https://www.kunstpalast.de/de/programm/kalender/"
    ],
    "firstSeen": "2026-12-07T16:37:28+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -312,7 +369,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -340,7 +397,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -368,7 +425,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -396,7 +453,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -424,7 +481,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -481,7 +538,7 @@
     "https://jugendring-duesseldorf.de/termine/list/?tribe-bar-date"
    ],
    "firstSeen": "2026-12-03T04:57:18+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -509,7 +566,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -537,7 +594,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -565,7 +622,7 @@
     "https://www.krefeld.de/kitsch-kunst-co-am-19-september"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -594,7 +651,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -622,7 +679,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-25T15:32:24+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -651,7 +708,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
    ],
    "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -707,7 +764,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
    ],
    "firstSeen": "2026-11-30T16:39:16+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -736,7 +793,7 @@
     "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -792,7 +849,7 @@
     "https://www.krefeld.de/tradition-40-linner-weihnachtsmarkt"
    ],
    "firstSeen": "2026-12-06T14:39:15+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-30T12:58:10+01:00",
    "verified": false,
    "free": true,
    "price": "",
