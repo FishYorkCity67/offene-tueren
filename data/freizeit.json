@@ -2,8 +2,8 @@
  "version": 1,
  "feed": "freizeit",
  "title": "Freizeit & Events",
- "generated": "2026-12-30T12:58:10+01:00",
- "count": 30,
+ "generated": "2026-12-31T13:27:00+01:00",
+ "count": 26,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
   {
@@ -27,123 +27,11 @@
     "https://museum-kaiserswerth.de/aktuelles/andrea-bertolt-mohr-rheinwaerts"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": true,
    "price": "",
    "openingHours": "Samstag 14–17 Uhr",
-   "daily": false
-  },
-  {
-   "id": "d78258f775ab90",
-   "title": "Weihnachtsmarkt in Düsseldorf",
-   "org": "Weihnachten",
-   "category": "saisonal",
-   "start": "2026-11-19T00:00:00+01:00",
-   "end": "2026-12-30T23:59:00+01:00",
-   "allDay": true,
-   "address": "",
-   "city": "Düsseldorf",
-   "lat": 51.225402,
-   "lng": 6.776314,
-   "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "Zur Vorweihnachtszeit erstrahlt die Stadt jedes Jahr im festlichen Glanz: Der Lichterdom strahlt hell, es duftet nach gebrannten Mandeln und der Düsseldorfer Weihnachtsmarkt lockt mit Kunsthandwerk, Altstadtmarkt und …",
-   "sources": [
-    "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
-   ],
-   "firstSeen": "2026-11-23T15:50:49+01:00",
-   "lastSeen": "2026-11-29T14:29:52+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "",
-   "daily": false
-  },
-  {
-   "id": "491a4f69f1d00e",
-   "title": "Düsseldorfer Weihnachtsmarkt",
-   "org": "Düsseldorfer Weihnachtsmarkt",
-   "category": "saisonal",
-   "start": "2026-11-19T11:00:00+01:00",
-   "end": "2026-12-30T15:00:00+01:00",
-   "allDay": false,
-   "address": "40213 Düsseldorf",
-   "city": "Düsseldorf",
-   "lat": 51.225402,
-   "lng": 6.776314,
-   "url": "https://www.visitduesseldorf.de/event/duesseldorfer-weihnachtsmarkt-c632015b44",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "« zurück Weihnachtsmarkt Düsseldorfer Weihnachtsmarkt Düsseldorf in der Vorweihnachtszeit – das riecht nach gebrannten Mandeln und weihnachtlichen Gewürzen. In diesem Jahr öffnet der Weihnachtsmarkt vom 19. November …",
-   "sources": [
-    "https://www.visitduesseldorf.de/event/duesseldorfer-weihnachtsmarkt-c632015b44"
-   ],
-   "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "Donnerstag, 24. Dezember) ist er von 11 bis 15 Uhr",
-   "daily": true
-  },
-  {
-   "id": "d03ec4e50361a4",
-   "title": "Weihnachtsmarkt",
-   "org": "Löbbecke Museum",
-   "category": "saisonal",
-   "start": "2026-12-30T00:00:00+01:00",
-   "end": "2026-12-30T23:59:00+01:00",
-   "allDay": true,
-   "address": "Kaiserswerther Straße 380, 40474 Düsseldorf",
-   "city": "Düsseldorf",
-   "lat": 51.256458,
-   "lng": 6.74983,
-   "url": "https://www.duesseldorf.de/aktuelles/news",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "Weihnachtsmarkt mit seinen unterschiedlichen Themenmärkten zwischen Rheinufer und Schadowstraße lockt auch in diesem Jahr wieder viele Gäste in die Landeshauptstadt. Der Markt in der Düsseldorfer …",
-   "sources": [
-    "https://www.duesseldorf.de/aktuelles/news"
-   ],
-   "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "",
-   "daily": false
-  },
-  {
-   "id": "76daa0dc376092",
-   "title": "Weihnachtsmarkt in Düsseldorf",
-   "org": "Weihnachten",
-   "category": "saisonal",
-   "start": "2026-12-30T00:00:00+01:00",
-   "end": "2026-12-30T23:59:00+01:00",
-   "allDay": true,
-   "address": "",
-   "city": "Düsseldorf",
-   "lat": 51.225402,
-   "lng": 6.776314,
-   "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "Zur Vorweihnachtszeit erstrahlt die Stadt jedes Jahr im festlichen Glanz: Der Lichterdom strahlt hell, es duftet nach gebrannten Mandeln und der Düsseldorfer Weihnachtsmarkt lockt mit Kunsthandwerk, Altstadtmarkt und …",
-   "sources": [
-    "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
-   ],
-   "firstSeen": "2026-11-20T14:04:38+01:00",
-   "lastSeen": "2026-11-20T14:04:38+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "",
    "daily": false
   },
   {
@@ -167,7 +55,7 @@
     "https://www.kunsthalle-duesseldorf.de/"
    ],
    "firstSeen": "2026-12-30T12:58:10+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -195,7 +83,7 @@
     "https://www.stadt-ratingen.de/veranstaltungskalender"
    ],
    "firstSeen": "2026-12-21T12:57:14+01:00",
-   "lastSeen": "2026-12-29T13:44:21+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -224,7 +112,7 @@
     "https://www.kunsthalle-duesseldorf.de/"
    ],
    "firstSeen": "2026-12-30T12:58:10+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -255,7 +143,7 @@
     "https://clemens-sels-museum-neuss.de/kalender/familienfuehrung-22-11-2026"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -341,7 +229,7 @@
     "https://www.kunstpalast.de/de/programm/kalender/"
    ],
    "firstSeen": "2026-12-07T16:37:28+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -369,7 +257,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -397,7 +285,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -425,7 +313,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -453,7 +341,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -481,7 +369,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -538,7 +426,7 @@
     "https://jugendring-duesseldorf.de/termine/list/?tribe-bar-date"
    ],
    "firstSeen": "2026-12-03T04:57:18+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -566,7 +454,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -594,7 +482,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -622,7 +510,7 @@
     "https://www.krefeld.de/kitsch-kunst-co-am-19-september"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -651,7 +539,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -679,7 +567,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-25T15:32:24+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -708,9 +596,9 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
    ],
    "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
-   "free": null,
+   "free": true,
    "price": "",
    "openingHours": "",
    "daily": false
@@ -764,7 +652,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
    ],
    "firstSeen": "2026-11-30T16:39:16+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -793,7 +681,7 @@
     "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -849,7 +737,7 @@
     "https://www.krefeld.de/tradition-40-linner-weihnachtsmarkt"
    ],
    "firstSeen": "2026-12-06T14:39:15+01:00",
-   "lastSeen": "2026-12-30T12:58:10+01:00",
+   "lastSeen": "2026-12-31T13:27:00+01:00",
    "verified": false,
    "free": true,
    "price": "",
