@@ -2,8 +2,8 @@
  "version": 1,
  "feed": "freizeit",
  "title": "Freizeit & Events",
- "generated": "2026-12-31T13:27:00+01:00",
- "count": 26,
+ "generated": "2027-01-01T13:55:21+01:00",
+ "count": 25,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
   {
@@ -27,7 +27,7 @@
     "https://museum-kaiserswerth.de/aktuelles/andrea-bertolt-mohr-rheinwaerts"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -55,7 +55,7 @@
     "https://www.kunsthalle-duesseldorf.de/"
    ],
    "firstSeen": "2026-12-30T12:58:10+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -83,7 +83,7 @@
     "https://www.stadt-ratingen.de/veranstaltungskalender"
    ],
    "firstSeen": "2026-12-21T12:57:14+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -112,7 +112,7 @@
     "https://www.kunsthalle-duesseldorf.de/"
    ],
    "firstSeen": "2026-12-30T12:58:10+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -143,7 +143,7 @@
     "https://clemens-sels-museum-neuss.de/kalender/familienfuehrung-22-11-2026"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -229,7 +229,7 @@
     "https://www.kunstpalast.de/de/programm/kalender/"
    ],
    "firstSeen": "2026-12-07T16:37:28+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -257,7 +257,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -285,7 +285,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -313,7 +313,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -341,7 +341,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -369,40 +369,11 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": true,
    "price": "",
    "openingHours": "Samstag, 31. Juli, von 7 bis 14 Uhr",
-   "daily": false
-  },
-  {
-   "id": "2212a3c5f8bd2b",
-   "title": "Trödelmarkt auf dem Sprödentalplatz \"Kitsch, Kunst & Co.\" am 18. April",
-   "org": "Krefeld",
-   "category": "flohmarkt",
-   "start": "2027-04-18T12:00:00+02:00",
-   "end": "2027-04-18T17:00:00+02:00",
-   "allDay": false,
-   "address": "",
-   "city": "Krefeld",
-   "lat": 51.326021,
-   "lng": 6.569501,
-   "url": "https://www.krefeld.de/kitsch-kunst-co-am-18-april",
-   "minAge": null,
-   "audience": "alle",
-   "needsAdult": false,
-   "description": "entalplatz \"Kitsch, Kunst & Co.\" am 18. April Datum 01.04.2026 - Lesedauer 1 Minuten Vorlesen © Stadt Krefeld, Presse und Kommunikation Trödelmarkt \"Kitsch, Kunst & Co\" auf dem Sprödentalplatz in Krefeld. Der nächste …",
-   "sources": [
-    "https://www.krefeld.de/kitsch-kunst-co-am-18-april",
-    "https://www.krefeld.de/veranstaltungen"
-   ],
-   "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-11-16T13:52:23+01:00",
-   "verified": false,
-   "free": null,
-   "price": "",
-   "openingHours": "Freitag, 10. April, von 12 bis 17 Uhr",
    "daily": false
   },
   {
@@ -426,7 +397,7 @@
     "https://jugendring-duesseldorf.de/termine/list/?tribe-bar-date"
    ],
    "firstSeen": "2026-12-03T04:57:18+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -454,7 +425,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -482,7 +453,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -510,7 +481,7 @@
     "https://www.krefeld.de/kitsch-kunst-co-am-19-september"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -539,7 +510,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -567,7 +538,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-25T15:32:24+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -596,7 +567,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
    ],
    "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -681,7 +652,7 @@
     "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -737,7 +708,7 @@
     "https://www.krefeld.de/tradition-40-linner-weihnachtsmarkt"
    ],
    "firstSeen": "2026-12-06T14:39:15+01:00",
-   "lastSeen": "2026-12-31T13:27:00+01:00",
+   "lastSeen": "2027-01-01T13:55:21+01:00",
    "verified": false,
    "free": true,
    "price": "",
