@@ -2,7 +2,7 @@
  "version": 1,
  "feed": "freizeit",
  "title": "Freizeit & Events",
- "generated": "2027-01-01T13:55:21+01:00",
+ "generated": "2027-01-02T12:35:22+01:00",
  "count": 25,
  "ageRule": "Fachpublikum ausgeblendet; minAge = Mindestalter laut Quelle (App filtert nach eigenem Alter)",
  "events": [
@@ -27,7 +27,7 @@
     "https://museum-kaiserswerth.de/aktuelles/andrea-bertolt-mohr-rheinwaerts"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -55,7 +55,7 @@
     "https://www.kunsthalle-duesseldorf.de/"
    ],
    "firstSeen": "2026-12-30T12:58:10+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -83,7 +83,7 @@
     "https://www.stadt-ratingen.de/veranstaltungskalender"
    ],
    "firstSeen": "2026-12-21T12:57:14+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -112,7 +112,7 @@
     "https://www.kunsthalle-duesseldorf.de/"
    ],
    "firstSeen": "2026-12-30T12:58:10+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -143,7 +143,7 @@
     "https://clemens-sels-museum-neuss.de/kalender/familienfuehrung-22-11-2026"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -229,7 +229,7 @@
     "https://www.kunstpalast.de/de/programm/kalender/"
    ],
    "firstSeen": "2026-12-07T16:37:28+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -257,7 +257,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -285,7 +285,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -313,7 +313,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -341,7 +341,7 @@
     "https://clemens-sels-museum-neuss.de/kalender"
    ],
    "firstSeen": "2026-12-19T11:07:54+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -369,7 +369,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -397,7 +397,7 @@
     "https://jugendring-duesseldorf.de/termine/list/?tribe-bar-date"
    ],
    "firstSeen": "2026-12-03T04:57:18+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -405,17 +405,17 @@
    "daily": false
   },
   {
-   "id": "e06e0436a6d4e5",
+   "id": "85592bd5bec507",
    "title": "Rheinkirmes in Düsseldorf",
-   "org": "www.visitduesseldorf.de",
+   "org": "Rheinkirmes Düsseldorf 2026",
    "category": "saisonal",
    "start": "2027-07-25T00:00:00+02:00",
    "end": "2027-07-25T23:59:00+02:00",
    "allDay": true,
    "address": "",
    "city": "Düsseldorf",
-   "lat": 51.225402,
-   "lng": 6.776314,
+   "lat": 51.227643,
+   "lng": 6.765399,
    "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf",
    "minAge": null,
    "audience": "alle",
@@ -425,7 +425,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/rheinkirmes-duesseldorf"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -453,7 +453,7 @@
     "https://www.krefeld.de/kitschkunstundco"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -481,7 +481,7 @@
     "https://www.krefeld.de/kitsch-kunst-co-am-19-september"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -510,7 +510,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-12T01:42:15+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -538,7 +538,7 @@
     "https://www.krefeld.de/veranstaltungen"
    ],
    "firstSeen": "2026-11-25T15:32:24+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -567,7 +567,7 @@
     "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
    ],
    "firstSeen": "2026-11-21T13:45:44+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": true,
    "price": "",
@@ -652,7 +652,7 @@
     "https://www.krefeld.de/weihnachtsmarkt-made-krefeld-zieht-besucher"
    ],
    "firstSeen": "2026-11-28T14:11:39+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": null,
    "price": "",
@@ -708,7 +708,7 @@
     "https://www.krefeld.de/tradition-40-linner-weihnachtsmarkt"
    ],
    "firstSeen": "2026-12-06T14:39:15+01:00",
-   "lastSeen": "2027-01-01T13:55:21+01:00",
+   "lastSeen": "2027-01-02T12:35:22+01:00",
    "verified": false,
    "free": true,
    "price": "",
